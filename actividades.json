@@ -1,0 +1,807 @@
+[
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Visual II",
+        "subtitulo": "Evidencia de Aprendizaje Etapa 1",
+        "valor": "5pts",
+        "entrega": "29/08/2025 22:54"
+    },
+    {
+        "dia": 29,
+        "titulo": "Seguridad en Informática y Laboratorio I",
+        "subtitulo": "E1 Dimensión 1. Recuperación: Fundamentos de la seguridad en informática",
+        "valor": "0pts",
+        "entrega": "29/08/2025 23:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Evidencia de Aprendizaje 1: Tabla de Categorías de los SI",
+        "valor": "7pts",
+        "entrega": "29/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Dimensión 2. Comprensión: Mapa Conceptual",
+        "valor": "3pts",
+        "entrega": "29/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Seguridad en Informática y Laboratorio I",
+        "subtitulo": "Dimensión 2. Comprensión: Reporte de Investigación",
+        "valor": "3pts",
+        "entrega": "29/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "E1 Dimensión 1. Recuperación: Cuestionario en Línea",
+        "valor": "0pts",
+        "entrega": "29/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Elección Vocacional",
+        "subtitulo": "Evidencia de aprendizaje 1: Ensayo",
+        "valor": "20pts",
+        "entrega": "29/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Mediación Escolar",
+        "subtitulo": "Evidencia de aprendizaje 1: Escrito",
+        "valor": "7pts",
+        "entrega": "29/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Seguridad en Informática y Laboratorio I",
+        "subtitulo": "Evidencia de Aprendizaje 1: Línea de tiempo.",
+        "valor": "7pts",
+        "entrega": "29/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Naturaleza de la Vida",
+        "subtitulo": "Evidencia de Aprendizaje 1: Línea del tiempo",
+        "valor": "8pts",
+        "entrega": "29/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Lógica",
+        "subtitulo": "Evidencia de aprendizaje 1: Organizador gráfico",
+        "valor": "7pts",
+        "entrega": "29/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Web II",
+        "subtitulo": "Evidencia de Aprendizaje l. Exposición electrónica",
+        "valor": "5pts",
+        "entrega": "29/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Base de Datos II",
+        "subtitulo": "Evidencia de aprendizaje: Laboratorio",
+        "valor": "5pts",
+        "entrega": "29/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Mecánica y el Entorno",
+        "subtitulo": "Evidencia de Aprendizaje 1: Reporte de práctica de laboratorio",
+        "valor": "8pts",
+        "entrega": "31/08/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E1 Evidencia de Aprendizaje. Semana 4: Síntesis",
+        "valor": "5pts",
+        "entrega": "01/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "Evidencia de aprendizaje 1: Ensayo",
+        "valor": "7pts",
+        "entrega": "01/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Visual II",
+        "subtitulo": "Autoevaluacion 2",
+        "valor": "0pts",
+        "entrega": "04/09/2025 23:30"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Visual II",
+        "subtitulo": "Trabajo Diario Etapa 2",
+        "valor": "5pts",
+        "entrega": "05/09/2025 22:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "Elección Vocacional",
+        "subtitulo": "Examen Diagnóstico Etapa 2",
+        "valor": "0pts",
+        "entrega": "05/09/2025 23:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Naturaleza de la Vida",
+        "subtitulo": "Evaluación Diagnóstica Etapa 2",
+        "valor": "0pts",
+        "entrega": "05/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "Examen diagnóstico etapa 2",
+        "valor": "0pts",
+        "entrega": "07/09/2025 23:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E2 D1. Semana 1: Cuestionario en línea.",
+        "valor": "0pts",
+        "entrega": "07/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E2 D1. Semana 1: Reporte",
+        "valor": "0pts",
+        "entrega": "08/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "E2-Actividad de semana 1",
+        "valor": "0pts",
+        "entrega": "08/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Mecánica y el Entorno",
+        "subtitulo": "Examen Diagnóstico Etapa 2",
+        "valor": "0pts",
+        "entrega": "12/09/2025 23:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Dimensión 2. Comprensión: Solicitud de proyecto",
+        "valor": "3pts",
+        "entrega": "12/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E2 D2. Semana 2: Mapa mental",
+        "valor": "2.5pts",
+        "entrega": "15/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "E2-Actividad de semana 2",
+        "valor": "0pts",
+        "entrega": "15/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Base de Datos II",
+        "subtitulo": "Dimensión 2. Comprensión: Tabla comparativa",
+        "valor": "5pts",
+        "entrega": "19/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Web II",
+        "subtitulo": "Dimensión 3. Análisis: Tabla Comparativa",
+        "valor": "5pts",
+        "entrega": "19/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E2 D3. Semana 3: Mapa conceptual",
+        "valor": "2.5pts",
+        "entrega": "22/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "E2-Actividad de semana 3",
+        "valor": "0pts",
+        "entrega": "22/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Seguridad en Informática y Laboratorio I",
+        "subtitulo": "Evidencia de aprendizaje 2: Línea de tiempo",
+        "valor": "7pts",
+        "entrega": "26/09/2025 23:09"
+    },
+    {
+        "dia": 29,
+        "titulo": "Seguridad en Informática y Laboratorio I",
+        "subtitulo": "Dimensión 2. Comprensión: Cuadro sinóptico",
+        "valor": "3pts",
+        "entrega": "26/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Mediación Escolar",
+        "subtitulo": "Evidencia de aprendizaje 2: Cuadro Sinóptico",
+        "valor": "7pts",
+        "entrega": "26/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Naturaleza de la Vida",
+        "subtitulo": "Evidencia de aprendizaje 2: Historieta",
+        "valor": "8pts",
+        "entrega": "26/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Lógica",
+        "subtitulo": "Evidencia de aprendizaje 2: Matriz de inducción",
+        "valor": "7pts",
+        "entrega": "26/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Mecánica y el Entorno",
+        "subtitulo": "Evidencia de Aprendizaje 2: Práctica con simulador de movimientos",
+        "valor": "8pts",
+        "entrega": "26/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Elección Vocacional",
+        "subtitulo": "Evidencia de aprendizaje 2: Reporte",
+        "valor": "15pts",
+        "entrega": "26/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Web II",
+        "subtitulo": "Evidencia de Aprendizaje ll. Exposición del proceso de creación de un HOST",
+        "valor": "5pts",
+        "entrega": "26/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Evidencia de Aprendizaje: Diagrama de Gantt del Proyecto",
+        "valor": "7pts",
+        "entrega": "26/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Base de Datos II",
+        "subtitulo": "Evidencia de aprendizaje: Script",
+        "valor": "5pts",
+        "entrega": "26/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E2 Evidencia de Aprendizaje. Semana 4: Síntesis",
+        "valor": "5pts",
+        "entrega": "29/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "Evidencia de aprendizaje 2: Estudio de caso",
+        "valor": "7pts",
+        "entrega": "29/09/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Elección Vocacional",
+        "subtitulo": "Examen Diagnóstico Etapa 3",
+        "valor": "0pts",
+        "entrega": "03/10/2025 23:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Naturaleza de la Vida",
+        "subtitulo": "Evaluación Diagnóstica Etapa 3",
+        "valor": "0pts",
+        "entrega": "03/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "Examen diagnóstico etapa 3",
+        "valor": "0pts",
+        "entrega": "05/10/2025 23:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E3 D1. Semana 1: Cuestionario en línea.",
+        "valor": "0pts",
+        "entrega": "05/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Visual II",
+        "subtitulo": "Evidencia de Aprendizaje Etapa 3",
+        "valor": "5pts",
+        "entrega": "06/10/2025 22:57"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E3 D1. Semana 1: Reporte",
+        "valor": "0pts",
+        "entrega": "06/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "E3-Actividad de semana 1",
+        "valor": "0pts",
+        "entrega": "06/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Visual II",
+        "subtitulo": "Trabajo Diario Etapa 3",
+        "valor": "5pts",
+        "entrega": "10/10/2025 22:57"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Mecánica y el Entorno",
+        "subtitulo": "Examen Diagnóstico Etapa 3",
+        "valor": "0pts",
+        "entrega": "10/10/2025 23:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Dimensión2. Comprensión: Recolección de datos",
+        "valor": "2.5pts",
+        "entrega": "10/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E3 D2 y D3. Semana 2: Reporte y Cuadro comparativo",
+        "valor": "3pts",
+        "entrega": "13/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "E3-Actividad de semana 2",
+        "valor": "0pts",
+        "entrega": "13/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Base de Datos II",
+        "subtitulo": "Dimensión 2. Comprensión: Tabla comparativa",
+        "valor": "5pts",
+        "entrega": "17/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Dimensión 3. Análisis: Estudio de factibilidad",
+        "valor": "2.5pts",
+        "entrega": "17/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E3 D4. Semana 3: Estudio de un caso",
+        "valor": "2pts",
+        "entrega": "20/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "E3-Actividad de semana 3",
+        "valor": "0pts",
+        "entrega": "20/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Seguridad en Informática y Laboratorio I",
+        "subtitulo": "Dimensión 2. Comprensión: Cuadro Comparativo",
+        "valor": "3pts",
+        "entrega": "24/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Web II",
+        "subtitulo": "Dimensión 4. Aplicación: Programa Juego",
+        "valor": "4pts",
+        "entrega": "24/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Lógica",
+        "subtitulo": "Evidencia de aprendizaje 3: Cuadro comparativo",
+        "valor": "7pts",
+        "entrega": "24/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Mediación Escolar",
+        "subtitulo": "Evidencia de aprendizaje 3: Estudio de caso",
+        "valor": "7pts",
+        "entrega": "24/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Mecánica y el Entorno",
+        "subtitulo": "Evidencia de Aprendizaje 3: Informe académico",
+        "valor": "8pts",
+        "entrega": "24/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Seguridad en Informática y Laboratorio I",
+        "subtitulo": "Evidencia de aprendizaje 3: Mapa Conceptual",
+        "valor": "7pts",
+        "entrega": "24/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Naturaleza de la Vida",
+        "subtitulo": "Evidencia de aprendizaje 3: Presentación electrónica",
+        "valor": "8pts",
+        "entrega": "24/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Elección Vocacional",
+        "subtitulo": "Evidencia de aprendizaje 3: Proyecto de Investigación",
+        "valor": "20pts",
+        "entrega": "24/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Evidencia de Aprendizaje: Propuestas del SI",
+        "valor": "5pts",
+        "entrega": "24/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Base de Datos II",
+        "subtitulo": "Evidencia de aprendizaje: Script",
+        "valor": "5pts",
+        "entrega": "24/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E3 Evidencia de aprendizaje. Semana 4: Presentación digital",
+        "valor": "5pts",
+        "entrega": "27/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "Evidencia de aprendizaje 3: Escrito",
+        "valor": "7pts",
+        "entrega": "27/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Elección Vocacional",
+        "subtitulo": "Examen Diagnóstico Etapa 4",
+        "valor": "0pts",
+        "entrega": "31/10/2025 23:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Naturaleza de la Vida",
+        "subtitulo": "Evaluación Diagnóstica Etapa 4",
+        "valor": "0pts",
+        "entrega": "31/10/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "Examen diagnóstico etapa 4",
+        "valor": "0pts",
+        "entrega": "02/11/2025 23:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E4 D1. Semana 1: Cuestionario en línea.",
+        "valor": "0pts",
+        "entrega": "02/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E4 D1. Semana 1: Reporte",
+        "valor": "0pts",
+        "entrega": "03/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "E4-Actividad de semana 1",
+        "valor": "0pts",
+        "entrega": "03/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Mecánica y el Entorno",
+        "subtitulo": "Examen Diagnóstico Etapa 4",
+        "valor": "0pts",
+        "entrega": "07/11/2025 23:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Dimensión 2.Comprensión: Presentación",
+        "valor": "1pts",
+        "entrega": "07/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E4 D2 y D3. Semana 2: Mapa mental y Cuadro sinóptico",
+        "valor": "3pts",
+        "entrega": "10/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "E4-Actividad de semana 2",
+        "valor": "0pts",
+        "entrega": "10/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Web II",
+        "subtitulo": "Dimensión 4. Aplicación: Base de datos",
+        "valor": "4pts",
+        "entrega": "14/11/2025 23:55"
+    },
+    {
+        "dia": 29,
+        "titulo": "Base de Datos II",
+        "subtitulo": "Dimensión 2. Comprensión: Tabla comparativa",
+        "valor": "5pts",
+        "entrega": "14/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Dimensión 3:Análisis: Diagramas",
+        "valor": "2pts",
+        "entrega": "14/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Dimensión 4. Aplicación: Requerimientos del sistema",
+        "valor": "2pts",
+        "entrega": "14/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E4 D4. Semana 3: Reporte de Investigación",
+        "valor": "2pts",
+        "entrega": "17/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "E4-Actividad de semana 3",
+        "valor": "0pts",
+        "entrega": "17/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Seguridad en Informática y Laboratorio I",
+        "subtitulo": "Dimensión 2. Comprensión: Cuadro Comparativo",
+        "valor": "3pts",
+        "entrega": "21/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Web II",
+        "subtitulo": "Evidencia de Aprendizaje 4. Base de datos - Formulario",
+        "valor": "6pts",
+        "entrega": "21/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Seguridad en Informática y Laboratorio I",
+        "subtitulo": "Evidencia de aprendizaje 4: Mapa Conceptual",
+        "valor": "7pts",
+        "entrega": "21/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Elección Vocacional",
+        "subtitulo": "Evidencia de aprendizaje 4: Presentación digital",
+        "valor": "20pts",
+        "entrega": "21/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Evidencia de Aprendizaje 4: Prototipo de sistema",
+        "valor": "5pts",
+        "entrega": "21/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Naturaleza de la Vida",
+        "subtitulo": "Evidencia de Aprendizaje 4: Reporte escrito",
+        "valor": "8pts",
+        "entrega": "21/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Seguridad en Informática y Laboratorio I",
+        "subtitulo": "Evidencia de Aprendizaje: Ensayo",
+        "valor": "10pts",
+        "entrega": "21/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Base de Datos II",
+        "subtitulo": "Evidencia de aprendizaje: Script",
+        "valor": "5pts",
+        "entrega": "21/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Base de Datos II",
+        "subtitulo": "Evidencia de Aprendizaje: Script",
+        "valor": "10pts",
+        "entrega": "21/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Web II",
+        "subtitulo": "Elabora un sitio web aplicando los elementos de diseño, transiciones, efecto de comportamiento, formularios y bases datos acordes al contenido que defina el docente.",
+        "valor": "10pts",
+        "entrega": "24/11/2025 07:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Elección Vocacional",
+        "subtitulo": "PIA: Portafolio Digital",
+        "valor": "25pts",
+        "entrega": "24/11/2025 07:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Naturaleza de la Vida",
+        "subtitulo": "PIA: Video",
+        "valor": "8pts",
+        "entrega": "24/11/2025 07:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Análisis y Diseño de Sistemas de Información",
+        "subtitulo": "Producto Integrador de Aprendizaje: Proyecto de Análisis y Diseño de Sistemas de Información",
+        "valor": "10pts",
+        "entrega": "24/11/2025 07:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "E4 Evidencia de Aprendizaje. Semana 4: Reporte de consulta",
+        "valor": "5pts",
+        "entrega": "24/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "Evidencia de aprendizaje 4: Tabla comparativa",
+        "valor": "7pts",
+        "entrega": "24/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Web II",
+        "subtitulo": "Evidencia de Aprendizaje III. Construcción de un Sitio Web aplicando formularios y validación de datos",
+        "valor": "6pts",
+        "entrega": "24/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Sistemas de Calidad",
+        "subtitulo": "Reporte de caso práctico sobre la norma ISO 9001:2015",
+        "valor": "10pts",
+        "entrega": "24/11/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Introducción a las Ciencias Sociales",
+        "subtitulo": "PIA: Estudio de caso",
+        "valor": "12pts",
+        "entrega": "25/11/2025 07:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Visual II",
+        "subtitulo": "Actividad Transversal con Desarrollo de Sistemas de Información",
+        "valor": "10pts",
+        "entrega": "02/12/2025 14:51"
+    },
+    {
+        "dia": 29,
+        "titulo": "Lógica",
+        "subtitulo": "Evidencia de aprendizaje 4: Cartel informativo",
+        "valor": "7pts",
+        "entrega": "05/12/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Mediación Escolar",
+        "subtitulo": "Evidencia de aprendizaje 4: Diagrama de procesos",
+        "valor": "7pts",
+        "entrega": "05/12/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Mecánica y el Entorno",
+        "subtitulo": "Evidencia de Aprendizaje 4: Práctica con simuladores",
+        "valor": "8pts",
+        "entrega": "05/12/2025 23:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Lógica",
+        "subtitulo": "Artículo de Opinión",
+        "valor": "12pts",
+        "entrega": "08/12/2025 07:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Mediación Escolar",
+        "subtitulo": "PIA: Podcast de un caso de mediación escolar",
+        "valor": "12pts",
+        "entrega": "08/12/2025 07:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "La Mecánica y el Entorno",
+        "subtitulo": "PIA: Presentación de informe académico.",
+        "valor": "8pts",
+        "entrega": "08/12/2025 07:59"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Visual II",
+        "subtitulo": "Trabajo Diario Etapa 4",
+        "valor": "5pts",
+        "entrega": "08/12/2025 23:00"
+    },
+    {
+        "dia": 29,
+        "titulo": "Desarrollo Visual II",
+        "subtitulo": "Evidencia de Aprendizaje Etapa 4",
+        "valor": "5pts",
+        "entrega": "08/12/2025 23:01"
+    }
+]
